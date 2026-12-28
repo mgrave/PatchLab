@@ -330,7 +330,7 @@ public final class PatchLabTvPrefs {
     }
 
     public static boolean isBackgroundPlaybackEnabled() {
-        return isBgPlaybackPatched() && getBoolean(KEY_BG_PLAYBACK, true);
+        return isBgPlaybackPatched() && getBoolean(KEY_BG_PLAYBACK, false);
     }
 
     public static boolean isSkipSplashEnabled() {

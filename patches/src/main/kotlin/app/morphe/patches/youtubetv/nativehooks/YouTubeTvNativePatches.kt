@@ -162,7 +162,7 @@ val tvBackgroundPlaybackPatch = patch(
     name = "Background playback",
     description = "[Experimental] Prevents Chrobalt from freezing WebContents and dispatching background " +
         "blur/hidden events when switching apps or turning off the screen, keeping audio playback alive " +
-        "(toggleable in PatchLab TV Settings).",
+        "(disabled by default; toggleable in PatchLab TV Settings).",
     default = true,
 ) {
     category("Playback")
